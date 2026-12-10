@@ -88,9 +88,33 @@
       color: #9aa2b4;
       line-height: 1.45;
     }
+	    .yt-logo-link {
+      position: absolute;
+      top: 90px;
+      left: 50%;
+      transform: translateX(-50%);
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+
+    .yt-logo-link:hover {
+      transform: translateX(-50%) scale(1.04);
+      opacity: 0.9;
+    }
+
+    .yt-logo-img {
+      width: 160px;  /* Было 120px */
+      height: 160px; /* Было 120px */
+      object-fit: cover;
+      border-radius: 50%;
+      display: block;
+    }
   </style>
 </head>
 <body>
+  <a class="yt-logo-link" href="https://www.youtube.com/@merpripyati" target="_blank" rel="noopener noreferrer">
+    <img class="yt-logo-img" src="logo.png">
+  </a>
+
   <div class="container">
     <header>
       <div class="host">merpripyati.github.io</div>
