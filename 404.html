@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 — Тут ничего нет</title>
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 28px 20px;
+      text-align: center;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: #0f1115;
+      color: #e6e9ef;
+    }
+
+    .container {
+      max-width: 460px;
+      width: 100%;
+    }
+
+    .error-code {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 72px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #6b7488;
+  line-height: 1;
+  margin-top: -32px;    /* поднимает 404 вверх */
+  margin-bottom: 6px;    /* расстояние до «Страница не найдена» остаётся прежним */
+}
+
+.error-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #9aa2b4;
+  margin-bottom: 18px; /* увеличиваем зазор между заголовком и рамкой */
+}
+
+.meme-box {
+  width: fit-content;
+  max-width: 420px;
+  margin: 0 auto 18px;  /* уменьшаем нижний отступ на те же 10px, чтобы всё ниже не сдвинулось */
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #252b38;
+  background: #14171f;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+}
+
+.meme-box img {
+  display: block;
+  max-width: 100%;
+  width: auto;
+  height: auto;
+}
+
+    .loot-hint {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 13px;
+      letter-spacing: 0.04em;
+      color: #f0b429;
+      margin-bottom: 18px;
+    }
+
+    .message {
+      font-size: 15px;
+      line-height: 1.5;
+      color: #b2b9c7;
+      margin-bottom: 22px;
+    }
+
+    .social-links {
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      margin-bottom: 22px;
+    }
+
+    .social-btn {
+      flex: 1;
+      max-width: 160px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 14px;
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: background 0.15s, border-color 0.15s;
+    }
+
+    .btn-tg {
+      background: #17212b;
+      color: #4da6ff;
+      border: 1px solid #25394d;
+    }
+
+    .btn-tg:hover {
+      background: #1e2c3a;
+      border-color: #3b5a7a;
+    }
+
+    .btn-yt {
+      background: #241517;
+      color: #ff4d4d;
+      border: 1px solid #4a2123;
+    }
+
+    .btn-yt:hover {
+      background: #331d20;
+      border-color: #702f32;
+    }
+
+    .home-link {
+      display: inline-block;
+      font-size: 14px;
+      font-weight: 500;
+      color: #838d9e;
+      text-decoration: none;
+      border-bottom: 1px dashed #3d4657;
+      padding-bottom: 2px;
+      transition: color 0.15s, border-color 0.15s;
+    }
+
+    .home-link:hover {
+      color: #e6e9ef;
+      border-color: #748094;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="error-code">404</div>
+    <div class="error-title">Страница не найдена</div>
+
+    <div class="meme-box">
+      <img src="/404.png">
+    </div>
+
+    <div class="loot-hint"></div>
+
+    <p class="message">
+      Тут ничего нет, но вы можете подписаться на мой ТГ или Ютуб:
+    </p>
+
+    <div class="social-links">
+      <a class="social-btn btn-tg" href="https://t.me/banka2_0" target="_blank" rel="noopener">
+        Telegram
+      </a>
+      <a class="social-btn btn-yt" href="https://www.youtube.com/@merpripyati" target="_blank" rel="noopener">
+        YouTube
+      </a>
+    </div>
+
+    <div>
+      <a class="home-link" href="/">Вернуться на главную</a>
+    </div>
+  </div>
+</body>
+</html>
