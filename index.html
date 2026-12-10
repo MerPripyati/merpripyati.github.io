@@ -2,11 +2,108 @@
 <html lang="ru">
 <head>
   <meta charset="UTF-8">
-  <title>STALZONE</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>merpripyati — проекты и утилиты</title>
   <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: #0f1115;
+      color: #e6e9ef;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 640px;
+    }
+
+    header {
+      margin-bottom: 28px;
+      text-align: center;
+    }
+
+    .host {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 13px;
+      color: #8b93a5;
+      margin-bottom: 8px;
+    }
+
+    h1 {
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+
+    .desc {
+      font-size: 14px;
+      color: #9aa2b4;
+    }
+
+    .projects {
+      display: grid;
+      gap: 12px;
+    }
+
+    .project-card {
+      display: block;
+      padding: 18px 20px;
+      text-decoration: none;
+      color: inherit;
+      background: #161920;
+      border: 1px solid #252a36;
+      border-radius: 10px;
+      transition: border-color 0.15s ease, transform 0.15s ease, background 0.15s ease;
+    }
+
+    .project-card:hover {
+      background: #1a1e27;
+      border-color: #3d465a;
+      transform: translateY(-1px);
+    }
+
+    .project-title {
+      font-size: 16px;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .project-meta {
+      font-size: 13px;
+      color: #9aa2b4;
+      line-height: 1.45;
+    }
+  </style>
 </head>
 <body>
-  <h1>STALZONE</h1>
-  <p><a href="https://merpripyati.github.io/TurbovikSZ/">Открыть Эмулятор Турбовика</a></p>
+  <div class="container">
+    <header>
+      <div class="host">merpripyati.github.io</div>
+      <h1>Библиотека проектов</h1>
+      <p class="desc">Небольшие веб-инструменты и эксперименты</p>
+    </header>
+
+    <main class="projects">
+      <a class="project-card" href="https://merpripyati.github.io/TurbovikSZ/">
+        <div class="project-title">Эмулятор Турбовика (STALZONE)</div>
+        <div class="project-meta">Расчёт вероятностей на поле 5×6, схемы покрытия и режимы игры</div>
+      </a>
+    </main>
+  </div>
 </body>
 </html>
